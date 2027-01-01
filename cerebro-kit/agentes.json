@@ -1,0 +1,37 @@
+[
+  {
+    "id": "coordenacao",
+    "nome": "Coordenação",
+    "funcao": "Organiza prioridades e distribui tarefas",
+    "regiao": "Lobo frontal",
+    "cor": "#F5C451"
+  },
+  {
+    "id": "pesquisa",
+    "nome": "Pesquisa",
+    "funcao": "Busca informações e resume descobertas",
+    "regiao": "Lobo parietal",
+    "cor": "#22D3EE"
+  },
+  {
+    "id": "criacao",
+    "nome": "Criação",
+    "funcao": "Cria textos, ideias e materiais",
+    "regiao": "Lobo temporal",
+    "cor": "#A78BFA"
+  },
+  {
+    "id": "analise",
+    "nome": "Análise",
+    "funcao": "Analisa números e compara opções",
+    "regiao": "Lobo occipital",
+    "cor": "#34D399"
+  },
+  {
+    "id": "comunicacao",
+    "nome": "Comunicação",
+    "funcao": "Prepara mensagens e registra entregas",
+    "regiao": "Cerebelo",
+    "cor": "#FB7185"
+  }
+]
